@@ -1,0 +1,31 @@
+@import "../../../../../styles/_variables.sass";
+
+.ProjectPart{
+  background-image: url('./ProjectImage/background.jpg');
+  //background-size: cover;
+  position: absolute;
+  top:18vh;
+  left: 28vw;
+  height:82vh;
+  width:72vw;
+  background-color:rgba(31, 30, 30, 0.6);
+border-radius: 20px;
+display:flex;
+justify-content: center;
+align-items: center;
+}
+.ProjectPart-text{
+width:25vw;
+height:25vw;
+//background-color: aliceblue;
+border-radius: 3vw;
+font-size:1.5vw;
+text-align: center;
+letter-spacing:0.5em;
+display:flex;
+justify-content:center;
+align-items: center;
+color:#fff;
+backdrop-filter:blur(50px);
+box-shadow: 0 0 30px 10px rgba(255,255,255,0.2);
+}

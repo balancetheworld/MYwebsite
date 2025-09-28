@@ -1,0 +1,51 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 5029731 */
+  src: url('iconfont.woff2?t=1759051443377') format('woff2'),
+       url('iconfont.woff?t=1759051443377') format('woff'),
+       url('iconfont.ttf?t=1759051443377') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-HTML-fill:before {
+  content: "\e881";
+}
+
+.icon-html5:before {
+  content: "\e600";
+}
+
+.icon-git:before {
+  content: "\e708";
+}
+
+.icon-css:before {
+  content: "\e664";
+}
+
+.icon-javascript:before {
+  content: "\e636";
+}
+
+.icon-webpack:before {
+  content: "\e65b";
+}
+
+.icon-react:before {
+  content: "\e741";
+}
+
+.icon-nodejs:before {
+  content: "\e703";
+}
+
+.icon-typescript:before {
+  content: "\ecef";
+}
+

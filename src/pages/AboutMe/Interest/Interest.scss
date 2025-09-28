@@ -1,0 +1,25 @@
+@import "../../../styles/_variables.sass";
+.interest-textBOX{
+position:absolute;
+height:10vh;
+//width:22vw;
+top:8vh;
+left:8vw;
+font-size: 3.4VW;
+font-family: 'Courier New', Courier, monospace;
+font-weight: bold;
+//background-color: aqua;
+}
+
+.interest-detail{
+  position:absolute;
+  //height:10vh;
+//width:22vw;
+top:18vh;
+left:8vw;
+font-size: 1.7VW;
+font-family: 'Courier New', Courier, monospace;
+font-weight: bold;
+color:white
+//background-color: aqua;
+}

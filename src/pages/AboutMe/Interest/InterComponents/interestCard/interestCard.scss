@@ -1,0 +1,77 @@
+.interest-cardBox{
+  position:absolute;
+  bottom:14vh;
+  left:6%;
+  width:90%;
+  height:50vh;
+  background-color: rgba(31, 30, 30, 0.6);
+  display:flex;
+  border-radius: 20px;
+  justify-content:space-between;
+   align-items:center;
+}
+
+.interest-card{
+  flex:1;
+  //background-color: aliceblue;
+  height:70%;
+ // border-radius: 20px;
+  margin:10px;
+  perspective:1000px;
+position: relative;
+border-radius: 20px;
+//overflow: hidden;
+}
+.interest-card:hover .card-front{
+  transform: rotateY(-180deg);
+}
+.interest-card:hover .card-back{
+  transform: rotateY(0deg);
+}
+
+%card-all{
+  width:100%;
+  height:100%;
+    position:absolute;
+     transition: all .8s;
+    top:0px;
+    left:0px;
+    border-radius: 20px;
+    backface-visibility: hidden;
+}
+.card-front{
+  @extend %card-all;
+    transform-style: preserve-3d;
+  //background-color: rgba(238, 173, 173, 1);
+  z-index:1;
+}
+.card-back{
+  @extend %card-all;
+  //background-color: rgba(173, 238, 173, 1);
+transform:rotateY(180deg);
+box-sizing: border-box;
+font-family:'Courier New', Courier, monospace;
+font-size: 1vw;
+font-weight: 500;
+text-align: center;
+display:flex;
+justify-content:center;
+align-items:center;
+//text-decoration: ;
+padding:16px;
+}
+
+.front-shadow{
+  transform-style: inherit;
+  display: flex;
+  justify-content: center;
+   border-radius: 20px;
+  align-items: center;
+ span{
+  transform: translateZ(60px);
+  font-size: 2vw;
+    display: inline-block;
+     backface-visibility: hidden;
+  //color:aqua
+}
+}
